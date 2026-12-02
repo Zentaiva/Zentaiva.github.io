@@ -70,19 +70,4 @@
         </div>`;
   }
 
-  // Stat counters
-  document.querySelectorAll('[data-stat="posts"]').forEach((el) => {
-    el.textContent = String(posts.length);
-  });
-  document.querySelectorAll('[data-stat="categories"]').forEach((el) => {
-    el.textContent = String(categories.length);
-  });
-  document.querySelectorAll('[data-stat="ctfs"]').forEach((el) => {
-    el.textContent = String(new Set(posts.map((post) => post.event).filter(Boolean)).size);
-  });
-
-  // Page post count
-  document.querySelectorAll('[data-post-count]').forEach((el) => {
-    el.textContent = String(posts.length);
-  });
 })();

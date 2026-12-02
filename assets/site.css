@@ -76,16 +76,6 @@ h1 {
 .hero-desc { color: var(--dim); font-size: 13px; max-width: 580px; }
 .hero-desc strong { color: var(--text); font-weight: 500; }
 
-.stats {
-  display: flex;
-  gap: 2.5rem;
-  margin-top: 2rem;
-  padding-top: 2rem;
-  border-top: 1px solid var(--border);
-}
-.stat-val { font-family: var(--sans); font-size: 1.4rem; font-weight: 600; color: var(--hi); }
-.stat-key { font-size: 11px; letter-spacing: 0.1em; color: var(--dim); text-transform: uppercase; }
-
 /* ── breadcrumb ── */
 .breadcrumb { font-size: 11px; color: var(--dim); margin-bottom: 1.6rem; }
 .breadcrumb a { color: var(--dim); transition: color 0.15s; }
@@ -104,7 +94,6 @@ h1 {
   white-space: nowrap;
 }
 .section-line { flex: 1; height: 1px; background: var(--border); }
-.section-count { font-size: 11px; color: var(--dim); white-space: nowrap; }
 .section-link { font-size: 11px; color: var(--dim); white-space: nowrap; transition: color 0.15s; }
 .section-link:hover { color: var(--accent); }
 
@@ -246,6 +235,5 @@ footer .sep { margin: 0 0.5rem; color: var(--border); }
 @media (max-width: 520px) {
   header, main { padding-left: 1.2rem; padding-right: 1.2rem; }
   h1 { font-size: 1.5rem; }
-  .stats { gap: 1.8rem; }
   nav { gap: 1.1rem; }
 }
