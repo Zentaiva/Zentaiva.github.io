@@ -174,22 +174,6 @@ h1 {
 
 .card-dot { color: #353840; }
 
-/* ── archive ── */
-.archive-card {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1.5rem;
-}
-.archive-card .card-desc { margin-bottom: 0; }
-.archive-arrow {
-  color: var(--dim);
-  font-size: 1.1rem;
-  transition: color 0.15s, transform 0.15s;
-  flex-shrink: 0;
-}
-.archive-card:hover .archive-arrow { color: var(--accent); transform: translate(2px, -2px); }
-
 /* ── contact ── */
 .contact-grid {
   display: grid;
@@ -264,5 +248,4 @@ footer .sep { margin: 0 0.5rem; color: var(--border); }
   h1 { font-size: 1.5rem; }
   .stats { gap: 1.8rem; }
   nav { gap: 1.1rem; }
-  .archive-card { gap: 1rem; }
 }

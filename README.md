@@ -2,7 +2,7 @@
 
 Personal blog of **s4nch0** — 17-year-old cybersecurity researcher and 3rd-year college student in Information Security.
 
-- `/` — bio, all blog posts, CTF-Writeups archive link, contacts
+- `/` — bio, all blog posts, contacts
 - `/blogs` — all blog posts
 
 There are **no category pages**. Every blog card shows its category at the top:
@@ -11,7 +11,7 @@ There are **no category pages**. Every blog card shows its category at the top:
 ## Structure
 
 ```
-index.html                  home: bio, all posts, archive, contact
+index.html                  home: bio, all posts, contact
 blogs/index.html            all posts
 blogs/_template/index.html  ready-to-copy post template
 blogs/<slug>/index.html     a published post
