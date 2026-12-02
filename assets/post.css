@@ -1,0 +1,160 @@
+/* ── single post ── */
+main.post { padding-top: 3.5rem; }
+
+.post-hero { margin-bottom: 2rem; }
+.post-hero h1 { font-size: 1.8rem; margin-bottom: 0.65rem; }
+.post-hero .hero-desc { max-width: 100%; }
+
+.post-kicker {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+  font-size: 11px;
+  color: var(--dim);
+  margin-bottom: 0.8rem;
+}
+.post-kicker .card-date,
+.post-kicker .card-read { color: var(--dim); }
+.post-kicker .card-dot { color: #353840; }
+
+main.post hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 2rem 0;
+}
+
+/* ── article content ── */
+.content p {
+  margin-bottom: 0.95rem;
+  color: var(--text);
+  line-height: 1.85;
+}
+
+.content h2 {
+  font-family: var(--sans);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--hi);
+  margin: 2.2rem 0 0.7rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.content h2 .num {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--accent);
+  background: #1a2540;
+  border: 1px solid #2a3d5e;
+  border-radius: 2px;
+  padding: 0 5px;
+  font-weight: 400;
+}
+
+.content h3 {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text);
+  margin: 1.4rem 0 0.5rem;
+}
+
+.content ul,
+.content ol {
+  margin: 0.5rem 0 1rem 1.2rem;
+  color: var(--text);
+}
+.content li { margin-bottom: 0.3rem; }
+
+.content a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.content code {
+  font-family: var(--mono);
+  font-size: 12px;
+  background: #1a1c21;
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  padding: 1px 4px;
+  color: #d6d9e2;
+}
+
+.content pre {
+  background: #0d0e10;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 1rem 1.1rem;
+  overflow-x: auto;
+  margin: 1rem 0 1.2rem;
+}
+.content pre code {
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--text);
+  font-size: 12.5px;
+}
+
+.content blockquote {
+  border-left: 2px solid var(--accent);
+  padding: 0.2rem 0 0.2rem 1rem;
+  margin: 1.2rem 0;
+  color: var(--dim);
+}
+
+.content img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  margin: 1rem 0;
+}
+
+.note,
+.warn,
+.flag {
+  border: 1px solid;
+  border-radius: 3px;
+  padding: 0.8rem 1rem;
+  margin: 1.2rem 0;
+  font-size: 12.5px;
+  line-height: 1.7;
+}
+.note { border-color: #2a3d5e; background: rgba(91, 141, 217, 0.04); color: var(--text); }
+.warn { border-color: #3d3010; background: rgba(184, 154, 74, 0.04); color: var(--text); }
+.flag { border-color: #1e3d2a; background: rgba(74, 158, 107, 0.06); color: var(--green); }
+
+.takeaways {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  padding: 1rem 1.2rem;
+  margin-top: 2rem;
+}
+.takeaways-title {
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  color: var(--dim);
+  text-transform: uppercase;
+  margin-bottom: 0.6rem;
+}
+.takeaways ul { list-style: none; padding: 0; margin: 0; }
+.takeaways li { padding: 0.2rem 0; font-size: 12.5px; color: var(--text); margin: 0; }
+.takeaways li::before { content: '— '; color: var(--dim); }
+
+.post-end {
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+.post-end a { font-size: 12px; color: var(--dim); transition: color 0.15s; }
+.post-end a:hover { color: var(--accent); }
+
+@media (max-width: 520px) {
+  .post-hero h1 { font-size: 1.5rem; }
+}

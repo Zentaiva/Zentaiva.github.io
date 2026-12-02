@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>Post title — s4nch0</title>
+  <meta name="description" content="Short description of the post." />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css" />
+  <link rel="stylesheet" href="/assets/post.css" />
+</head>
+<body>
+
+<!--
+  POST TEMPLATE
+
+  1. Copy this folder:
+       blogs/_template  ->  blogs/my-post-name
+
+  2. Edit the fields below:
+       - <title>
+       - category badge (label + cat-* class)
+       - date / read time
+       - <h1> and hero description
+       - article content
+
+  3. Register the post in /assets/posts.js.
+
+  Category classes:
+    cat-others  cat-ctf-writeups  cat-offensive  cat-defensive
+-->
+
+<header>
+  <a href="/" class="logo"><span class="at">~</span>/s4nch0</a>
+  <nav>
+    <a href="/blogs/">blogs</a>
+    <a href="/#contact">contact</a>
+    <a href="https://github.com/Zentaiva" target="_blank" rel="noopener">github</a>
+  </nav>
+</header>
+
+<main class="post">
+
+  <div class="breadcrumb">
+    <a href="/">home</a>
+    <span class="sep">/</span>
+    <a href="/blogs/">blogs</a>
+    <span class="sep">/</span>
+    Post title
+  </div>
+
+  <div class="hero post-hero">
+    <div class="post-kicker">
+      <span class="card-cat cat-others">Others</span>
+      <span class="card-dot">·</span>
+      <span class="card-date">Dec 2, 2026</span>
+      <span class="card-dot">·</span>
+      <span class="card-read">4 min read</span>
+    </div>
+    <h1>Post title</h1>
+    <p class="hero-desc">One-line introduction that explains what this post is about.</p>
+  </div>
+
+  <hr>
+
+  <div class="content">
+
+    <p>
+      Start writing here. This template already uses the same fonts, colors and spacing as the rest of the blog.
+      Replace this paragraph with your introduction.
+    </p>
+
+    <h2><span class="num">01</span> First section</h2>
+    <p>
+      A normal paragraph. Inline code looks like <code>this</code>, and links look like
+      <a href="https://example.com" target="_blank" rel="noopener">this</a>.
+    </p>
+
+    <pre><code>nmap -sV -p- target.example.com</code></pre>
+
+    <div class="note">
+      Use <code>note</code> for useful context.
+    </div>
+
+    <div class="warn">
+      Use <code>warn</code> for warnings and important details.
+    </div>
+
+    <div class="flag">
+      Use <code>flag</code> for flags or key results: FLAG{example}
+    </div>
+
+    <h2><span class="num">02</span> Second section</h2>
+    <p>
+      Add screenshots with a normal image tag. They are automatically styled to match the site.
+    </p>
+
+    <ul>
+      <li>First point</li>
+      <li>Second point</li>
+      <li>Third point</li>
+    </ul>
+
+    <div class="takeaways">
+      <div class="takeaways-title">// takeaways</div>
+      <ul>
+        <li>What you learned</li>
+        <li>What you would do differently</li>
+        <li>Useful references</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="post-end">
+    <a href="/blogs/">← all blogs</a>
+  </div>
+
+</main>
+
+<footer>
+  <a href="https://github.com/Zentaiva" target="_blank" rel="noopener">github</a>
+  <span class="sep">·</span>
+  <a href="https://t.me/Zernoesema" target="_blank" rel="noopener">telegram</a>
+  <span class="sep">·</span>
+  <a href="mailto:flundi.floundy90@gmail.com">email</a>
+</footer>
+
+</body>
+</html>
