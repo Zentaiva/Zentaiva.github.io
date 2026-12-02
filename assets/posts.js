@@ -15,6 +15,15 @@ window.SITE = {
 
   posts: [
     {
+      title: 'WorldSkills 2026 Kazakhstan, 3 место по ИБ',
+      href: '/blogs/worldskills-2026-kazakhstan/',
+      category: 'others',
+      date: '2026-12-02',
+      summary: '3 место на WorldSkills 2026 Kazakhstan по ИБ. Что из себя представляют модули и стоит ли участвовать.',
+      tags: ['worldskills', 'infosec'],
+      read: '4 min'
+    },
+    {
       title: 'BrOWSER BOSS FIGHT',
       href: 'https://zentaiva.github.io/CTF-Writeups/Web-Browser-Boss-Fight/',
       category: 'ctf-writeups',
